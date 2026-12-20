@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#261a22">
+  <title>태양타로 ☀ 오늘, 마음이 가는 카드</title>
+  <meta name="description" content="연애와 재회, 사업과 취업, 친구와 이사까지. 태양타로에서 오늘의 한 장과 세 장 리딩을 만나고 썬라이트 선생님과 태양타로 카카오 채널도 만나보세요.">
+  <link rel="canonical" href="https://a01037780022-sudo.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="태양타로">
+  <meta property="og:title" content="태양타로 · 오늘, 마음이 가는 카드">
+  <meta property="og:description" content="오늘의 한 장부터 세 장 리딩까지. 오늘의 카드를 뒤집어 보세요. 금빛 폭죽과 함께 펼쳐지는 태양타로 리딩.">
+  <meta property="og:url" content="https://a01037780022-sudo.github.io/">
+  <meta property="og:image" content="https://a01037780022-sudo.github.io/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="따뜻한 햇살 아래 놓인 금빛 태양 타로 카드">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="./styles.css?v=10">
+  <link rel="stylesheet" href="./reveal.css?v=10">
+  <script src="./tarot-minor.js?v=11" defer></script>
+  <script src="./tarot-data.js?v=11" defer></script>
+  <script src="./tarot-story.js?v=11" defer></script>
+  <script src="./reveal.js?v=11" defer></script>
+  <script src="./app.js?v=10" defer></script>
+<style>
+/* Consultation menu */
+.sun-menu{padding:clamp(4rem,8vw,7rem) 0;background:radial-gradient(circle at 9% 15%,#fff0aa 0,transparent 24%),radial-gradient(circle at 93% 80%,#ffd9c2 0,transparent 25%),linear-gradient(135deg,#fffaf0,#fff4dc 56%,#fff8f3);color:#432b2b}
+.sun-menu .sun-menu-wrap{max-width:1120px;width:min(90%,1120px);margin:auto}
+.sun-menu .sun-menu-heading{text-align:center;max-width:720px;margin:0 auto 2.5rem}
+.sun-menu .sun-eyebrow{display:inline-block;color:#a55024;font-size:.8rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.sun-menu h2{font-size:clamp(2rem,5vw,3.6rem);line-height:1.2;letter-spacing:-.045em;margin:.6rem 0 1rem;color:#573325}
+.sun-menu .sun-menu-heading p{color:#73574b;line-height:1.8;margin:0}
+.sun-menu .sun-plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.sun-menu .sun-plan{position:relative;display:flex;flex-direction:column;min-width:0;padding:1.7rem;border:1px solid #f2d2ad;border-radius:1.5rem;background:rgba(255,255,255,.88);box-shadow:0 16px 44px rgba(162,99,43,.10)}
+.sun-menu .sun-plan.featured{background:linear-gradient(155deg,#fff4d8,#ffe6c6);border:2px solid #edb14e;box-shadow:0 18px 45px rgba(195,122,42,.19)}
+.sun-menu .sun-plan-mark{display:flex;align-items:center;justify-content:space-between;color:#b46c2b;font-size:.8rem;font-weight:800;letter-spacing:.08em}
+.sun-menu .sun-plan-mark span:last-child{font-size:1.55rem}
+.sun-menu h3{font-size:1.4rem;color:#4e3028;margin:1.1rem 0 .25rem}
+.sun-menu .sun-plan-desc{font-size:.92rem;line-height:1.75;color:#77594e;margin:.25rem 0 1.2rem;min-height:3.2em}
+.sun-menu .sun-price{margin:auto 0 1.3rem;color:#542f24;font-size:2rem;font-weight:800;letter-spacing:-.05em}
+.sun-menu .sun-price small{font-size:1rem;font-weight:600;margin-left:.12rem}
+.sun-menu .sun-link{display:block;text-align:center;padding:.85rem 1rem;border-radius:999px;background:#543329;color:white;text-decoration:none;font-weight:800}
+.sun-menu .featured .sun-link{background:#e48932;color:#2f1d13}
+.sun-menu .sun-link:hover,.sun-menu .sun-link:focus-visible{filter:brightness(.92);outline:3px solid #f1b95b;outline-offset:3px}
+.sun-menu .sun-note{text-align:center;color:#725548;font-size:.87rem;line-height:1.8;margin:1.5rem auto 0;max-width:680px}
+@media(max-width:760px){.sun-menu .sun-plans{grid-template-columns:1fr}.sun-menu .sun-plan{padding:1.4rem}.sun-menu .sun-plan-desc{min-height:0}.sun-menu h2{font-size:2.1rem}}
+</style>
+</head>
+<body>
+  <a class="skip" href="#reading">카드 고르기로 건너뛰기</a>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="wordmark" href="#top" aria-label="태양타로 홈"><span aria-hidden="true">☀</span><strong>태양타로</strong></a>
+      <nav aria-label="주요 메뉴">
+        <a href="#reading">카드 리딩</a>
+        <a href="#next-reading">썬라이트 선생님</a>
+        <a href="#reviews">후기</a>
+        <a href="#consultation-prices">상담 가격</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button button-kakao" href="https://pf.kakao.com/_zMxcsn">카카오 채널 홈 보기 <span aria-hidden="true">↗</span></a>
+        <a class="header-quote" href="#contact">견적·1:1 문의</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-lights" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="hero-brand" lang="en"><span aria-hidden="true">✷</span> Taeyang Tarot</p>
+          <h1 id="hero-title">자꾸 마음에 걸리는<br><em>그 질문이 있나요?</em></h1>
+          <p class="hero-description">기다리는 연락부터 새로 시작할 일까지. 마음이 먼저 가는 카드에 오늘의 질문을 놓아보세요.</p>
+          <div class="hero-actions">
+            <a class="button button-sun" href="#reading">지금 카드 뒤집기 <span aria-hidden="true">↓</span></a>
+            <a class="button hero-teacher-link" href="#next-reading">썬라이트 선생님 만나기 <span aria-hidden="true">↘</span></a>
+          </div>
+          <button class="quiet-button" id="welcome-voice" type="button" hidden>▷ 인사말 듣기</button>
+        </div>
+        <figure class="hero-image">
+          <picture>
+            <source media="(max-width: 720px)" srcset="./assets/sunlight-mobile.webp">
+            <img src="./assets/sunlight.webp" width="1280" height="960" alt="햇살에 반짝이는 금박 태양 카드와 로즈, 세이지 색 타로 카드" fetchpriority="high">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <section class="reading wrap" id="reading" aria-labelledby="reading-title">
+      <div class="reading-intro">
+        <p class="date-label" id="reading-date"></p>
+        <h2 id="reading-title">지금 나에게 필요한<br>카드는 어떤 카드일까요?</h2>
+        <p>메이저 22장과 마이너 56장, 총 78장 중에서 뽑아요. 리딩 방식과 주제를 고른 뒤 마음이 끌리는 색을 눌러 보세요.</p>
+      </div>
+
+      <div class="reading-layout">
+        <div class="reading-options">
+          <fieldset>
+            <legend>어떻게 볼까요?</legend>
+            <div class="mode-row" id="modes">
+              <button type="button" data-mode="one" aria-pressed="false">한 장 뽑기</button>
+              <button type="button" data-mode="three" aria-pressed="true">세 장 뽑기</button>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>지금 마음에 걸리는 일</legend>
+            <div class="topics" id="topics" aria-label="리딩 주제"></div>
+          </fieldset>
+          <details class="question" id="question-details">
+            <summary>마음속 질문을 적어두기 <span>선택</span></summary>
+            <label class="sr-only" for="question-text">마음속 질문</label>
+            <input id="question-text" placeholder="예를 들어, 이번 기회에 한번 도전해 볼까?" maxlength="100" autocomplete="off">
+            <small>질문은 이 화면에만 표시됩니다.</small>
+          </details>
+        </div>
+
+        <div class="deck-panel">
+          <p class="deck-note" id="deck-note">마음이 끌리는 색을 골라 세 장을 펼쳐 보세요.</p>
+          <div class="deck" aria-label="타로 카드 세 가지 색">
+            <button class="deck-choice rose" data-color="rose" aria-pressed="false" type="button">
+              <span class="card-back" aria-hidden="true"><span class="card-corners">✦</span><span class="foil-sun">✷</span><span class="card-corners">✦</span></span>
+              <span class="choice-label">로즈</span>
+            </button>
+            <button class="deck-choice gold" data-color="gold" aria-pressed="false" type="button">
+              <span class="card-back" aria-hidden="true"><span class="card-corners">✦</span><span class="foil-sun">☀</span><span class="card-corners">✦</span></span>
+              <span class="choice-label">골드</span>
+            </button>
+            <button class="deck-choice sage" data-color="sage" aria-pressed="false" type="button">
+              <span class="card-back" aria-hidden="true"><span class="card-corners">✦</span><span class="foil-sun">✺</span><span class="card-corners">✦</span></span>
+              <span class="choice-label">세이지</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <section class="reveal-stage" id="reveal-stage" aria-labelledby="reveal-title" hidden>
+        <div class="reveal-stage-head">
+          <div>
+            <p class="reveal-kicker" id="reveal-kicker"></p>
+            <h3 id="reveal-title">카드를 직접 뒤집어 보세요</h3>
+          </div>
+          <button class="reveal-sound" id="reveal-sound" type="button" aria-label="폭죽 효과음" aria-pressed="true">효과음 켬</button>
+        </div>
+        <p class="reveal-progress" id="reveal-progress" role="status"></p>
+        <div class="reveal-cards" id="reveal-cards"></div>
+        <div class="reveal-stage-actions">
+          <button class="button button-sun" id="show-reading" type="button" hidden>카드 해석 보기 <span aria-hidden="true">↓</span></button>
+          <button class="quiet-button stage-reset" id="stage-reset" type="button">색 다시 고르기</button>
+        </div>
+      </section>
+
+      <noscript><p>카드를 보려면 브라우저의 자바스크립트를 켜 주세요. 상담 링크는 바로 이용할 수 있습니다.</p></noscript>
+      <article class="result" id="result" aria-labelledby="result-title" hidden>
+        <div class="result-head">
+          <div>
+            <p class="result-topic" id="result-topic"></p>
+            <h3 id="result-title" tabindex="-1"></h3>
+          </div>
+          <button class="button button-outline" id="return-to-deck" type="button">카드로 돌아가기</button>
+        </div>
+        <p class="result-question" id="result-question" hidden></p>
+        <div class="readings" id="result-cards"></div>
+        <div class="result-thread">
+          <h4 id="result-thread-title"></h4>
+          <p id="result-thread"></p>
+        </div>
+        <div class="takeaway">
+          <span aria-hidden="true">✷</span>
+          <div><h4>오늘 내가 해볼 한 가지</h4><p id="result-action"></p></div>
+        </div>
+        <div class="result-actions">
+          <button class="button button-dark" id="save-story" type="button">스토리 이미지 만들기</button>
+          <button class="button button-outline" id="reading-voice" type="button" hidden>▷ 리딩 듣기</button>
+          <a class="button button-kakao" href="#next-reading">다음 이야기가 궁금하다면? <span aria-hidden="true">↓</span></a>
+        </div>
+      </article>
+
+    </section>
+
+    <section class="next-reading wrap" id="next-reading" aria-labelledby="next-reading-title">
+      <div class="next-heading">
+        <h2 id="next-reading-title">다음 이야기가 궁금하다면?</h2>
+        <p>카드를 뒤집고도 마음에 남은 질문이 있다면, 썬라이트 선생님에게 내 이야기를 들려주세요.</p>
+      </div>
+      <div class="next-grid">
+        <article class="next-feature next-teacher">
+          <div class="next-feature-content">
+            <p class="next-label">운세7 타로 상담</p>
+            <h3>썬라이트 선생님</h3>
+            <p>그 사람의 속마음부터 재회·금전·사업 고민까지. 선생님 소개와 상담 후기를 만나보세요.</p>
+            <a class="button button-sun" href="https://www.unse7.com/counselors/detail/11398">운세7 썬라이트 보러 가기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="next-feature next-channel">
+          <div class="next-feature-content">
+            <p class="next-label">카카오톡 채널</p>
+            <h3>타로 태양골드</h3>
+            <p>태양타로 소식과 공지를 한곳에서 확인하세요.</p>
+            <a class="button button-kakao" href="https://pf.kakao.com/_zMxcsn">카카오 채널 홈 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+      <a class="text-link direct-inquiry" href="#contact">견적·1:1 문의 <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="wrap reviews-inner">
+        <div>
+          <h2 id="reviews-title">당신의 후기</h2>
+          <p>카드가 마음에 남았나요? 어떤 장면이 기억났는지 들려주세요.</p>
+          <a class="text-link" href="https://www.unse7.com/counselors/detail/11398">운세7에서 상담 후기 보기 ↗</a>
+          <div class="review-list" id="review-list"></div>
+          <p class="review-empty" id="review-empty">공개된 후기가 아직 없어요.</p>
+        </div>
+        <form id="review-form">
+          <label for="review-name">별명</label>
+          <input id="review-name" name="nickname" maxlength="24" placeholder="예를 들어, 햇살" autocomplete="off" required>
+          <label for="review-body">후기</label>
+          <textarea id="review-body" name="review" rows="4" maxlength="600" placeholder="오늘 마음에 남은 이야기를 적어주세요." required></textarea>
+          <small>복사하거나 이메일 앱을 열어 후기를 보내실 수 있어요.</small>
+          <div class="review-actions">
+            <button type="submit" class="button button-dark" disabled>후기 복사</button>
+            <button type="button" class="button button-outline" id="review-email">이메일로 후기 보내기 <span aria-hidden="true">↗</span></button>
+          </div>
+          <p class="form-status" id="review-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="sun-menu" id="consultation-prices" aria-labelledby="sun-menu-title">
+      <div class="sun-menu-wrap">
+        <div class="sun-menu-heading">
+          <span class="sun-eyebrow">✦ Sunlight Tarot · 1:1 consultation ✦</span>
+          <h2 id="sun-menu-title">당신의 이야기에<br>햇살을 더하는 시간</h2>
+          <p>짧게 묻고 싶은 질문부터 오래 마음에 담아둔 고민까지.<br>지금 내게 필요한 상담을 골라보세요.</p>
+        </div>
+        <div class="sun-plans">
+          <article class="sun-plan">
+            <div class="sun-plan-mark"><span>LIGHT MOMENT</span><span aria-hidden="true">✧</span></div>
+            <h3>10분 상담</h3>
+            <p class="sun-plan-desc">지금 가장 궁금한 이야기를<br>가볍게 꺼내고 싶을 때</p>
+            <p class="sun-price">10,000<small>원</small></p>
+            <a class="sun-link" href="https://pf.kakao.com/_zMxcsn">10분 상담 문의하기 ↗</a>
+          </article>
+          <article class="sun-plan featured">
+            <div class="sun-plan-mark"><span>WARM CONVERSATION</span><span aria-hidden="true">☀</span></div>
+            <h3>20분 상담</h3>
+            <p class="sun-plan-desc">마음에 걸린 고민을<br>조금 더 차분히 나누고 싶을 때</p>
+            <p class="sun-price">20,000<small>원</small></p>
+            <a class="sun-link" href="https://pf.kakao.com/_zMxcsn">20분 상담 문의하기 ↗</a>
+          </article>
+          <article class="sun-plan">
+            <div class="sun-plan-mark"><span>DEEPER READING</span><span aria-hidden="true">✺</span></div>
+            <h3>집중 상담</h3>
+            <p class="sun-plan-desc">복잡하게 얽힌 이야기를<br>더 깊이 들여다보고 싶을 때</p>
+            <p class="sun-price">38,000<small>원</small></p>
+            <a class="sun-link" href="https://pf.kakao.com/_zMxcsn">집중 상담 문의하기 ↗</a>
+          </article>
+        </div>
+        <p class="sun-note">상담 가능 시간과 진행 방법, 집중 상담 시간 및 결제 방법은 카카오 채널 또는 전화로 문의해 주세요.</p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <div>
+          <span class="contact-sun" aria-hidden="true">☀</span>
+          <h2 id="contact-title">조금 더 깊게<br>이야기해 볼까요?</h2>
+          <p>연애·재회, 일과 진로, 사주·궁합까지. 상담 일정과 진행 방법은 카카오 채널이나 전화로 문의해 주세요.</p>
+        </div>
+        <div class="contact-card">
+          <h3>견적·금액·1:1 문의</h3>
+          <a class="button button-sun pay-button" href="https://www.payapp.kr/L/z4qoB1" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">💳</span> 1:1 전화상담 바로결제 (38,000원) <span aria-hidden="true">↗</span></a>
+          <p class="pay-note">페이앱 결제 · 타로상담 (1:1 전화상담) 38,000원</p>
+          <p>카카오톡 채널 <strong>타로 태양골드</strong></p>
+          <a class="button button-kakao" href="https://pf.kakao.com/_zMxcsn">카카오 채널 홈 보기 <span aria-hidden="true">↗</span></a>
+          <a class="button button-light-outline" href="mailto:msmh6595@nate.com?subject=%ED%83%9C%EC%96%91%ED%83%80%EB%A1%9C%20%EC%83%81%EB%8B%B4%20%EB%AC%B8%EC%9D%98"><span>이메일</span> msmh6595@nate.com</a>
+          <a class="button button-light-outline" href="tel:01037780022"><span>전화</span> 010-3778-0022</a>
+          <a class="text-link" href="https://www.unse7.com/counselors/detail/11398">운세7 썬라이트 선생님 ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div style="width:100%;line-height:1.8">
+        <strong>태양타로</strong>
+        <p>리딩은 마음을 돌아보는 데 참고해 주세요.</p>
+        <section id="business-info" aria-labelledby="business-info-title" style="margin-top:1.25rem;padding-top:1rem;border-top:1px solid currentColor">
+          <h2 id="business-info-title" style="font-size:1rem;margin:0 0 .6rem">사업자 정보</h2>
+          <p style="margin:.25rem 0">상호: 썬라이트(타로태양골드) · 대표자: 김민정</p>
+          <p style="margin:.25rem 0">사업자등록번호: 321-01-04123</p>
+          <p style="margin:.25rem 0">사업장 소재지: 서울특별시 강남구 논현로115길 47, 402호(논현동)</p>
+          <p style="margin:.25rem 0">상담 전화: <a href="tel:01037780022">010-3778-0022</a> · 이메일: <a href="mailto:msmh6595@nate.com">msmh6595@nate.com</a></p>
+          <p style="margin:.7rem 0"><a href="assets/business-proof-redacted.pdf" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:700">사업자등록증명 보기 ↗</a></p>
+          <p style="font-size:.8rem;margin:.25rem 0">개인정보를 가린 열람용 사본입니다. 서류 내용은 발급일 기준이며 변경될 수 있습니다.</p>
+          <p style="font-size:.8rem;margin:.65rem 0 0"><a href="https://sunlight-tarot-review-box.shgudtjq.chatgpt.site/admin">관리자 후기 관리</a></p>
+        </section>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="share-dialog" id="story-dialog" aria-labelledby="story-title">
+    <h2 id="story-title">내 타로 스토리</h2>
+    <img id="story-image" width="1080" height="1920" alt="선택한 카드와 오늘의 한 줄이 담긴 세로형 이미지">
+    <p>이미지를 저장해 인스타그램 스토리나 카톡에 올려보세요.</p>
+    <div class="story-actions">
+      <a id="story-download" class="button button-dark" download="taeyang-tarot-story.png">이미지 다운로드</a>
+      <button id="story-share" class="button button-outline" type="button" hidden>이미지 공유</button>
+      <button id="story-close" class="button button-outline" type="button">닫기</button>
+    </div>
+  </dialog>
+  <div class="reveal-fx" id="reveal-fx" aria-hidden="true"></div>
+  <p class="toast" id="toast" role="status" hidden></p>
+</body>
+</html>
