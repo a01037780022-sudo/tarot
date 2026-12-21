@@ -2,7 +2,7 @@
 
 [사이트 열기](https://a01037780022-sudo.github.io/tarot/)
 
-GitHub Pages에서 바로 열리는 정적 사이트입니다. 게시 설정은 Settings → Pages → Deploy from a branch → main → /(root)입니다.
+GitHub Pages에서 바로 열리는 정적 사이트입니다. 게시 설정은 Settings → Pages → Deploy from a branch → gh-pages → /(root)이며, 내용을 바꿀 때는 main과 gh-pages 브랜치에 함께 올립니다.
 
 - 오늘 한 장과 세 장 리딩은 한국 날짜·주제·색으로 결정됩니다.
 - 카카오 채널 홈과 운세7 썬라이트 프로필 링크는 index.html에 있습니다. 견적·1:1 문의는 이메일과 전화로 받습니다.
